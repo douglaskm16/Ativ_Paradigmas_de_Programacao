@@ -1,0 +1,3 @@
+Em Python é mais simples e fácil de entender,pois é uma linguagem
+de alto nível e exige menos código para fazer a mesma coisa.
+Já em C, o código é mais detalhado e longo.

@@ -1,0 +1,3 @@
+1- Ao executar o programa, as mensagens da função normal e da corrotina se intercalam.
+2- Porque ambas estão rodando concorrentemente.
+3- Corrotinas permitem execução concorrente e cooperativa dentro do mesmo programa, são leves e gerenciadas pelo runtime.

@@ -1,0 +1,5 @@
+Se fosse apenas goto, seria necessário criar
+rótulos para simular break, continue e return,
+oque pode tornar o código confuso e difícil de acompanhar.
+Com a obordagem moderna, a intenção fica clara, com fluxo
+mais legível e a manutenção fica mais simples.

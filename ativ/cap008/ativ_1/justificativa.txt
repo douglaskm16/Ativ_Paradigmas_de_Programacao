@@ -1,0 +1,4 @@
+O código com goto funciona, mas é difícil de entender e propenso
+a erros. A versão com while melhora a clareza, deixando evidente a
+condição de controle. A versão com for é a mais simples e legível,
+mostra diretamente a ideia de repetição sem precisar de variáveis extras.
